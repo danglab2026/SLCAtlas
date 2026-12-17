@@ -1,0 +1,52 @@
+<script setup lang="ts">
+import { useToggle, useDark } from '@vueuse/core'
+const theme = useTheme()
+const { drawer } = storeToRefs(useAppStore())
+const route = useRoute()
+const breadcrumbs = computed(() => {
+  return route!.matched
+    .filter((item) => item.meta && item.meta.title)
+    .map((r) => ({
+      title: r.meta.title!,
+      disabled: r.path === route.path || false,
+      to: r.path,
+    }))
+})
+const isDark = useDark({
+  onChanged(dark: boolean) {
+    theme.change(dark ? 'dark' : 'light')
+  },
+})
+const toggleDark = useToggle<true, false | null>(isDark)
+</script>
+
+<template>
+  <v-app-bar flat>
+    <v-app-bar-nav-icon @click="drawer = !drawer" />
+    <v-breadcrumbs :items="breadcrumbs" />
+    <v-spacer />
+    <div id="app-bar" />
+    <div class="mr-5">
+      <v-switch
+        :model-value="isDark"
+        color=""
+        hide-details
+        density="compact"
+        inset
+        false-icon="mdi-white-balance-sunny"
+        true-icon="mdi-weather-night"
+        style="opacity: 0.8"
+        @update:model-value="toggleDark"
+      />
+    </div>
+  </v-app-bar>
+</template>
+
+<style scoped>
+:deep(.v-breadcrumbs-divider) {
+  opacity: 0.5;
+}
+:deep(.v-switch__thumb .v-icon) {
+  --v-icon-size-multiplier: 1.2 !important;
+}
+</style>
