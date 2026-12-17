@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="96" height="96" role="img" aria-labelledby="title">
+  <title id="title">SLC Atlas membrane transporter</title>
+  <g id="membrane">
+    <g fill="none" stroke="#91C9E5" stroke-width="2.6" stroke-linecap="round">
+      <path d="M 7 37 C 12 45 3 51 8 60 M 13 37 C 18 45 9 51 14 60 M 21 37 C 26 45 17 51 22 60 M 27 37 C 32 45 23 51 28 60"/>
+      <path d="M 68 37 C 73 45 64 51 69 60 M 74 37 C 79 45 70 51 75 60 M 82 37 C 87 45 78 51 83 60 M 88 37 C 93 45 84 51 89 60"/>
+    </g>
+    <g fill="#6AAED6">
+      <circle cx="10" cy="34" r="5.5"/><circle cx="24" cy="34" r="5.5"/>
+      <circle cx="72" cy="34" r="5.5"/><circle cx="86" cy="34" r="5.5"/>
+      <circle cx="10" cy="63" r="5.5"/><circle cx="24" cy="63" r="5.5"/>
+      <circle cx="72" cy="63" r="5.5"/><circle cx="86" cy="63" r="5.5"/>
+    </g>
+  </g>
+  <g id="transporter">
+    <path fill="#167AC1" d="M 38 23 C 27 24 28 35 31 44 C 34 52 34 57 30 65 C 26 74 34 80 41 75 C 46 72 42 65 40 59 C 37 49 42 38 42 30 C 42 25 41 23 38 23 Z"/>
+    <path fill="#20B4BE" d="M 58 23 C 69 24 68 35 65 44 C 62 52 62 57 66 65 C 70 74 62 80 55 75 C 50 72 54 65 56 59 C 59 49 54 38 54 30 C 54 25 55 23 58 23 Z"/>
+  </g>
+  <path id="transport-arrow" fill="#126CAC" d="M 46 32 L 50 32 L 50 56 L 54 56 L 48 65 L 42 56 L 46 56 Z"/>
+  <circle cx="48" cy="10" r="5" fill="#167AC1"/>
+  <circle cx="45" cy="23" r="3" fill="#20B4BE"/>
+  <circle cx="48" cy="85" r="4.5" fill="#20B4BE"/>
+</svg>
