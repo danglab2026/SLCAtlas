@@ -1,0 +1,20 @@
+[Unit]
+Description=SLC Atlas R API
+After=network.target
+
+[Service]
+Type=simple
+User=slc-atlas
+Group=slc-atlas
+WorkingDirectory=/opt/slc-atlas
+ExecStart=/usr/bin/Rscript /opt/slc-atlas/deploy/run_api.R
+Restart=on-failure
+RestartSec=5
+Environment=OMP_NUM_THREADS=1
+Environment=OPENBLAS_NUM_THREADS=1
+NoNewPrivileges=true
+PrivateTmp=true
+UMask=0022
+
+[Install]
+WantedBy=multi-user.target
